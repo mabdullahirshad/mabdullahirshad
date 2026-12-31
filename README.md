@@ -3,7 +3,7 @@
 BS Computer Science student at the University of Central Punjab (Okara) and a web & mobile app developer. I build clean, user-friendly websites, e-commerce stores and mobile apps — and I learn by building real projects.
 
 ## Skills
-React.js · Next.js · React Native / Expo · Node.js · JavaScript · HTML / CSS · WordPress · MySQL / PostgreSQL · Supabase · Stripe Payments · OpenAI API · n8n · Git/GitHub · Netlify / Vercel Deployment · Python · C++
+React.js · Next.js · React Native / Expo · Node.js · JavaScript · HTML / CSS · WordPress · MySQL / PostgreSQL · Supabase · Git/GitHub · Stripe Payments · OpenAI API · n8n · Netlify / Vercel Deployment · Python · C++ · Digital Marketing · Communication
 
 ## Featured projects
 - **Campus Cart** — campus marketplace web app (React.js, Node.js) · [Live](https://campus-cart1.netlify.app/)
