@@ -19,6 +19,6 @@ https://abdullah-irshad.netlify.app/
 ## Contact
 - Email: abdullahirshad0098@gmail.com
 - WhatsApp: +92 326 4736747
-- LinkedIn: https://www.linkedin.com/in/abdullah-irshad-9ba8b4457/
+- LinkedIn: https://www.linkedin.com/in/muhammad-abdullah-9ba8b4457/
 
 I speak Urdu, English and Punjabi.
